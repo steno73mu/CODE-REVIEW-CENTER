@@ -184,13 +184,21 @@ Supported report formats are JSON, SARIF 2.1.0, and Markdown. Existing output fi
 
 This is a functional MVP in early development, not yet a production release. CI builds and installs wheel and source-distribution artifacts on Linux and Windows with Python 3.11-3.13, and smoke-tests Tk workspace startup on Linux (Xvfb) and Windows. Manual interactive usability testing is still required. The desktop interface still needs interactive testing on real Pop!_OS and Windows desktops. Cross-engine correlation needs a larger labeled fixture corpus, and the scanner presets need validation against real installed scanner versions.
 
-**Licensing:** no repository license has been selected yet. Public visibility does not grant permission to reuse or redistribute this project's code. A license decision and third-party license/notice audit are required before a formal open-source release.
+**Licensing:** this repository's original work is licensed under the **GNU General Public License v3.0 only (GPL-3.0-only)**; see [LICENSE](LICENSE). Third-party components remain under their respective licenses. Review the upstream license and notice obligations before redistributing scanner binaries, packages, or other third-party components.
 
 See [docs/release-readiness.md](docs/release-readiness.md) for the full release checklist and [docs/third-party-integrations.md](docs/third-party-integrations.md) for upstream scanner licensing and integration boundaries.
 
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [docs/architecture/overview.md](docs/architecture/overview.md), and [CHANGELOG.md](CHANGELOG.md).
+
+## Package Hosting
+
+Package repository hosting is graciously provided by [Cloudsmith](https://cloudsmith.com).
+
+[![OSS hosting by Cloudsmith](https://img.shields.io/badge/OSS%20hosting%20by-cloudsmith-blue?logo=cloudsmith&style=flat-square)](https://cloudsmith.com)
+
+This project is tested with [BrowserStack](https://www.browserstack.com).
 
 ## Principles
 
