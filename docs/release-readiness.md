@@ -4,7 +4,7 @@ The current branch is a functional MVP, not a production release. Complete this 
 
 ## Required decisions and validation
 
-- [ ] Select a repository license with the project owner. No license is currently granted by this repository.
+- [x] Select and publish the repository license: GNU GPL-3.0-only (`LICENSE`). This applies to original repository work; third-party scanners and dependencies retain their own licenses.
 - [x] Record current upstream scanner license files and confirm that scanner source/binaries are not vendored; see [third-party integration notes](third-party-integrations.md).
 - [x] Inspect the exact upstream license files at Semgrep v1.187.0 (LGPL-2.1) and Gitleaks v8.30.1 (MIT); no scanner binaries or third-party Python runtime dependencies are bundled.
 - [ ] Complete a notice audit for scanner distributions if a release package ever redistributes them, and audit any future runtime dependencies.
